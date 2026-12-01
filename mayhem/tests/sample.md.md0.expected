@@ -1,0 +1,30 @@
+<h1>Title</h1>
+
+<p>Some <em>emphasis</em>, <strong>strong</strong>, <code>code</code> and a <a href="http://example.com" title="t">link</a>.</p>
+
+<ul>
+<li>item one</li>
+<li>item two
+
+<ol>
+<li>nested</li>
+</ol></li>
+</ul>
+
+<blockquote>
+<p>quoted &ldquo;text&rdquo; &mdash; here&hellip;</p>
+</blockquote>
+
+<pre><code>indented code
+</code></pre>
+
+<p>Footnote<a class="noteref" id="fnref1" href="#fn1" title="Jump to note 1">[1]</a>.</p>
+
+<hr/>
+<ol id="notes">
+
+<li id="fn1">
+<p>The note.</p> <a href="#fnref1" title="Jump back to reference">[back]</a>
+</li>
+
+</ol>

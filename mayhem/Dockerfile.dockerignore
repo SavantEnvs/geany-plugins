@@ -1,0 +1,3 @@
+# keep local build output out of the build context (build.sh recreates it)
+mayhem/build/
+ctrf-report.json

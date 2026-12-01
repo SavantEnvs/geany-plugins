@@ -1,0 +1,7 @@
+Content-Length: 257
+Content-Type: application/vscode-jsonrpc; charset=utf-8
+
+{"jsonrpc": "2.0", "method": "textDocument/publishDiagnostics", "params": {"uri": "file:///a.c", "diagnostics": [{"range": {"start": {"line": 1, "character": 2}, "end": {"line": 1, "character": 5}}, "severity": 1, "message": "err \u00e9", "code": -350.0}]}}Content-Length: 110
+Content-Type: application/vscode-jsonrpc; charset=utf-8
+
+{"jsonrpc": "2.0", "id": "x", "error": {"code": -32601, "message": "no", "data": [true, false, null, [1, 2]]}}

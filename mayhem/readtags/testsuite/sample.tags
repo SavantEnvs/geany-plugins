@@ -1,0 +1,5 @@
+!_TAG_FILE_FORMAT	2	/extended format/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted/
+alpha	file.c	/^int alpha;$/;"	v	line:3
+beta	file.c	10;"	f	signature:(void)
+betamax	other.c	/^void betamax()$/;"	kind:function

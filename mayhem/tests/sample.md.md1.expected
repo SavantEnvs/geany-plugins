@@ -1,0 +1,23 @@
+\section{Title}
+
+Some \emph{emphasis}, \textbf{strong}, \texttt{code} and a \href{http://example.com}{link}.
+\begin{itemize}
+\item item one
+
+\item item two
+\begin{enumerate}
+\item nested
+
+\end{enumerate}
+
+\end{itemize}
+\begin{quote}
+
+quoted ``text'' --- here\ldots{}
+\end{quote}
+\begin{verbatim}
+indented code
+
+\end{verbatim}
+
+Footnote\footnote{The note.}.

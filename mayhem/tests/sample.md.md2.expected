@@ -1,0 +1,27 @@
+.H 1 "Title"
+.P
+Some \fIemphasis\fR, \fBstrong\fR, \fCcode\fR and a link (http://example.com).
+.BL
+.LI
+item one
+.LI
+item two
+.AL
+.LI
+nested
+.LE 1
+.LE 1
+.DS I
+.P
+quoted \[lq]text\[rq] \[em] here...
+.DE
+.VERBON 2
+indented code
+.VERBOFF
+.P
+Footnote\*F
+.FS
+.P
+The note.
+.FE
+.

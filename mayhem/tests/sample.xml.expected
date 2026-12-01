@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<root a="1">
+  <!-- c -->
+  <child>text</child>
+  <empty />
+  <![CDATA[x<y]]>
+  <n b='2' />
+</root>

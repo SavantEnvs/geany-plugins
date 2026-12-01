@@ -1,0 +1,11 @@
+project: savantenvs/geany-plugins
+target: gdb_mi
+
+cmds:
+  - cmd: /mayhem/fuzz_gdb_mi
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gdb_mi/testsuite

@@ -1,0 +1,8 @@
+format=2 sort=1
+pseudo !_TAG_FILE_FORMAT=2
+pseudo !_TAG_FILE_SORTED=1
+tag alpha file.c 3 v
+tag beta file.c 10 f
+tag betamax other.c 0 function
+find beta 10
+find betamax /^void betamax()$/
